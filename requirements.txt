@@ -1,0 +1,7 @@
+streamlit
+huggingface_hub
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+numpy
+pillow
+git+https://github.com/MuhaamedKhaleed/image-generation-gan.git
